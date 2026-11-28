@@ -1,1 +1,1 @@
-# Determinant_with_GaussJordan
+# Matrix-Transformation: A tool for studying Algebra.
